@@ -12111,3 +12111,14 @@ body .slider-component.ntwelcome{display:block;background:linear-gradient(#fff9f
 #ntcontact button:hover{background:#61213e}
 #contact-us :focus-visible{outline:3px solid #235d7d;outline-offset:2px}
 @media(max-width:740px){.ctgrid{grid-template-columns:1fr;gap:28px}.ctpair{grid-template-columns:1fr;gap:0}#ntcontact button{width:100%}}
+:root{--bar:190px}
+#ntbar{grid-template-rows:126px 64px}
+#ntbar nav{display:flex;justify-content:center;align-items:center;gap:clamp(4px,1vw,16px);font-size:clamp(16px,1.45vw,19px);font-weight:600}
+#ntbar nav a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:8px clamp(9px,1.35vw,22px);border:0;border-radius:24px;color:#234f67;transition:background .18s,color .18s,box-shadow .18s}
+#ntbar nav svg{width:19px;height:19px;flex:none;color:#893652}
+#ntbar nav a:hover,#ntbar nav a:focus-visible{background:#fffcf6;color:#76284b;text-decoration:none}
+#ntbar nav a[aria-current]{background:#803151;color:white;box-shadow:0 3px 0 #e7b958}
+#ntbar nav a[aria-current] svg{color:#ffe29c}
+@media(max-width:900px){#ntbar nav{gap:2px;font-size:16px}#ntbar nav a{padding:7px;gap:5px}}
+@media(max-width:790px){:root{--bar:186px}#ntbar{grid-template-rows:90px 96px}#ntbar img{height:88px;width:min(22vw,90px)}#ntbar nav{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;padding:1px 0 4px}#ntbar nav a{padding:3px;gap:4px;font-size:15px}}
+@media(max-width:480px){:root{--bar:202px}#ntbar{grid-template-rows:90px 112px}#ntbar nav a{flex-direction:column;gap:3px;min-height:50px;border-radius:14px;font-size:clamp(13px,3.8vw,15px)}#ntbar nav svg{height:17px;width:17px}}
