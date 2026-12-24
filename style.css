@@ -12179,3 +12179,34 @@ body .slider-component.ntwelcome{display:block;background:linear-gradient(#fff9f
 #cadeaux .merciFR{font:italic 20px/1.5 Georgia,serif;color:#792945}
 .giftthanks small{display:block;font:15px/1.4 Assistant,sans-serif;color:#596372}
 @media(max-width:760px){.giftthanks{grid-template-columns:1fr;gap:24px}}
+#ntbar .ntchoices{display:grid;grid-template-columns:auto auto;gap:6px 12px;align-items:center;justify-items:center}
+#ntbar .ntchoices .give{grid-column:2;grid-row:1/3;align-self:center}
+#ntbar .ntchoices .ntlang{grid-column:1;grid-row:1;font:700 16px/1.15 Assistant,Arial,sans-serif;color:#76284b;text-decoration:underline;text-underline-offset:4px;padding:5px}
+#ntlisten{grid-column:1;grid-row:2}
+@media(max-width:1100px){
+#ntbar .ntchoices{display:flex;flex-direction:column;gap:2px}
+#ntbar .ntchoices .give{padding:6px 10px;font-size:15px}
+#ntbar .ntchoices .ntlang{font-size:15px;padding:4px}
+#ntlisten{padding:4px 10px;font-size:14px;min-width:0}}
+@media(max-width:940px){
+#ntbar .ntchoices .give{padding:4px 7px;font-size:13px}
+#ntbar .ntchoices .ntlang{padding:2px;font-size:14px}
+#ntlisten{padding:3px 8px;font-size:13px}}
+html[dir=rtl] body,html[dir=rtl] body :is(div,p,span,em,article,section,main,aside,nav,header,footer,h1,h2,h3,h4,label,form,select,button,textarea,blockquote,dl,dd,dt,a,figure,input){direction:rtl!important;letter-spacing:normal}
+html[dir=rtl] body :is(h1,h2,h3,.signature,.signature em,.nfbrand span,.giftnote blockquote,.mcstat strong){font-family:Assistant,Arial,sans-serif!important;font-style:normal!important;font-weight:700!important}
+html[dir=rtl] :is(#about-us,#donation,#information,#projects,#media,#musical-center,#contact-us,#cadeaux,.ntpair,.nhstory,.ntvideo.social-profiles,#ntfoot){text-align:right}
+html[dir=rtl] body :is(a[href^="tel:"],a[href^="mailto:info"]:not([href*="?"]),input[type=email],input[type=tel],.giftthanks p.merciFR,.nttools,.ntdots,.ntfilm,.mcscore,.giftcall){direction:ltr!important;unicode-bidi:isolate}
+html[dir=rtl] .giftthanks .merciFR{text-align:left}
+html[dir=rtl] .giftdrop address{direction:ltr;text-align:right}
+html[dir=rtl] :is(.abnote,.prnote,.giftnote blockquote,.giftdrop>div+div){border-left:0!important;border-right:3px solid #e6b34b;padding-left:0;padding-right:15px}
+html[dir=rtl] #projects .prnote{padding-right:14px}
+html[dir=rtl] .mcstat strong{border-left:2px solid #e8bb64;border-right:none;padding-left:14px;padding-right:0}
+html[dir=rtl] .ntreport .ntcopy{padding-right:0!important;padding-left:12px}
+html[dir=rtl] .nttools h2{margin-left:auto!important;margin-right:0!important}
+html[dir=rtl] #ntbar .signature{line-height:.98}
+html[dir=rtl] .ntstats,html[dir=rtl] .impactfr{text-align:center}
+@media(max-width:750px){html[dir=rtl] #ntfoot{text-align:center}html[dir=rtl] .giftdrop>div+div{border-right:0;padding-right:0}}
+@media(max-width:720px){.mcscore{overflow:hidden}}
+@media(max-width:720px){.mcportrait span:first-of-type{left:0}.mcportrait span+span{right:0}}
+#ntbar .ntchoices .ntlang{display:inline-flex;align-items:center;justify-content:center;gap:6px;direction:ltr!important}
+.ntlang svg{border-radius:2px;box-shadow:0 0 0 1px #63324b26;flex:none}
