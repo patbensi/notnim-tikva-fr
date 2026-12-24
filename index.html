@@ -145,7 +145,32 @@ contactForm.addEventListener('submit',e=>{
 })
 const song=document.querySelector('#ntsong'),listen=document.querySelector('#ntlisten');
 song.volume=.32;
-function musicState(){listen.textContent=song.paused?'♫ Écouter':'Ⅱ Pause';listen.setAttribute('aria-pressed',String(!song.paused))}
-song.addEventListener('playing',musicState);song.addEventListener('pause',musicState);
-listen.onclick=async()=>{if(!song.paused){song.pause();return}try{await song.play()}catch{listen.textContent='Réessayer'}};
+function musicState(){
+ listen.textContent=song.paused?'♫ Écouter':'Ⅱ Pause';
+ listen.setAttribute('aria-label',song.paused?'Écouter Espoir':'Mettre Espoir en pause');
+ listen.setAttribute('aria-pressed',String(!song.paused))
+}
+song.addEventListener('play',musicState);song.addEventListener('pause',musicState);
+musicState();
+let voluntaryPause=false;
+try{voluntaryPause=sessionStorage.getItem('nt-paused')==='yes'}catch{}
+async function startMusic(auto){
+ try{await song.play()}
+ catch(err){
+  musicState();
+  if(auto&&err.name==='NotAllowedError')document.addEventListener('click',firstInteraction,true)
+ }
+}
+function firstInteraction(event){
+ if(!event.isTrusted)return;
+ document.removeEventListener('click',firstInteraction,true);
+ if(!voluntaryPause&&!listen.contains(event.target)&&song.paused)startMusic(false)
+}
+listen.onclick=()=>{
+ document.removeEventListener('click',firstInteraction,true);
+ voluntaryPause=!song.paused;
+ try{sessionStorage.setItem('nt-paused',voluntaryPause?'yes':'no')}catch{}
+ if(voluntaryPause)song.pause();else startMusic(false)
+};
+if(!voluntaryPause)startMusic(true);
 </script><script src="assets/69.js"></script><script src="assets/70.js"></script><script src="assets/71.js"></script><script src="assets/72.js"></script><script src="assets/73.js"></script></body></html>
