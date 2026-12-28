@@ -12431,3 +12431,47 @@ html[dir=rtl] #donation .abintro .ablabel{letter-spacing:normal}
  #about-us .contactHead h1{font-size:32px}
  #about-us .contactHead p{font-size:17px}
 }
+
+/* Album */
+#album{padding-top:26px;background:linear-gradient(165deg,#fff3e0,transparent 42%),linear-gradient(200deg,#ffedf1,#fffcf8 540px)}
+#album .albumMark{color:#ac3458;display:flex;align-items:center;justify-content:center;gap:12px;font:18px/1 Georgia,serif}
+.albumMark:before,.albumMark:after{content:"";width:64px;height:1px;background:#dba953}
+#album h1{font:normal clamp(34px,4.4vw,54px)/1.12 Georgia,serif;margin:7px auto 23px;text-wrap:balance}
+#album .albumChoices{display:grid;grid-template-columns:repeat(3,1fr);max-width:970px;margin:auto;gap:12px}
+#album .albumChoices button{display:flex;align-items:center;justify-content:center;gap:12px;text-align:start;border-radius:18px;border:1px solid #e8cfbf;padding:13px 8px;box-shadow:0 3px 12px #6120350a;font:700 clamp(16px,1.9vw,21px)/1.12 Assistant,sans-serif}
+#album .albumChoices button[aria-pressed=true]{background:linear-gradient(125deg,#74133c,#9b2550);color:white;box-shadow:0 4px #e8b85d,0 8px 18px #68143119;border-color:#811640}
+#album .albumChoices button:hover{border-color:#b87838}
+.albumChoices i{font:normal 24px/1 sans-serif}
+.albumChoices small{display:block;font:500 15px/1.2 Assistant,sans-serif;color:#6b5358;margin-top:4px}
+.albumChoices [aria-pressed=true] small{color:#ffe8b6}
+#album #retros .retroIntro h2,#album section>h2{font:normal clamp(25px,3vw,34px)/1.15 Georgia,serif;text-align:center;text-wrap:balance}
+#album #retros .retroIntro p{max-width:690px;font:400 18px/1.4 Assistant,sans-serif;text-wrap:balance}
+#album #retros button{display:flex;flex-direction:column;aspect-ratio:auto;background:white;border:1px solid #eedacf;border-radius:21px;padding:7px;box-shadow:0 6px 21px #68173314}
+#retros .filmCover{position:relative;width:100%;aspect-ratio:1.26;overflow:hidden;border-radius:15px;background:#542037}
+#album #retros .filmCover img{object-position:center 45%}
+#album #retros button:nth-of-type(2) img{scale:1.32;object-position:25% center}
+#album #retros button span{position:static;background:none;color:#483241;width:100%;padding:14px 6px 12px;font:600 clamp(17px,1.8vw,20px)/1.2 Assistant,sans-serif;justify-content:flex-start;gap:7px}
+#album #retros button strong{background:none;-webkit-text-fill-color:currentColor;color:#811843;font:normal clamp(32px,3.8vw,44px)/1 Georgia,serif;display:flex;align-items:center;gap:12px}
+#retros button strong:before,#retros button strong:after{content:"";width:32px;height:1px;background:#d5a358}
+#album #retros i{top:auto;bottom:12px;left:14px;transform:none;width:46px;height:46px;font-size:17px}
+#album #retros time{top:auto;bottom:15px;right:13px;left:auto;line-height:1.2;font-size:14px}
+#album #retros button:hover{border-color:#d4a759}
+#album .retroThanks{border:1px solid #e9c791}
+#album .retroThanks strong{font:normal clamp(24px,2.5vw,32px)/1.2 Georgia,serif;margin-bottom:6px}
+#album section>h2{display:flex;align-items:center;gap:16px}
+#album section>h2:before,#album section>h2:after{content:"";height:1px;flex:1;background:#eacbb3}
+#album section button[data-file$=".jpg"]{border:4px solid white;box-shadow:0 4px 14px #53213920;cursor:zoom-in}
+@media(min-width:681px) and (max-width:760px){#album #retros:not([hidden]){grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}#album #retros button{height:100%}}
+@media(max-width:680px){
+ #album .albumChoices{gap:5px}
+ #album .albumChoices button{flex-direction:column;gap:6px;text-align:center;padding:10px 3px;font-size:15px;border-radius:13px;justify-content:flex-start}
+ .albumChoices span{display:flex;flex:1;flex-direction:column;justify-content:space-between}
+ .albumChoices small{font-size:12px;text-wrap:balance}
+ #album .albumChoices i{font-size:20px}
+ #album #retros .filmCover{aspect-ratio:1.55}
+ #album #retros .retroIntro p{font-size:17px}
+}
+
+#album .albumChoices{align-items:stretch;grid-template-columns:repeat(3,minmax(0,1fr))}
+#album .albumChoices button{min-width:0;overflow-wrap:anywhere}
+@media(max-width:360px){#album .albumChoices button{font-size:13px}}
