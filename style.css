@@ -12018,7 +12018,7 @@ body .slider-component.ntwelcome{display:block;background:linear-gradient(#fff9f
 .nhstory .ntfilm figure img{display:block;width:100%;height:100%;object-fit:cover;border-radius:0}
 .nhstory .ntfilm .visit img,.nhstory .ntfilm .friends img{position:absolute;width:455%;height:auto;max-width:none;left:-106%;top:0}
 .nhstory .ntfilm .friends img{width:326%;left:auto;right:0;top:auto;bottom:0}
-.nhstory figcaption{font-size:17px;font-weight:600;text-align:center;margin-top:16px;color:#235d7d}
+
 .nhstory .nttools{margin:12px 0 0}
 .nhstory .ntdots{margin-top:2px}
 @media(max-width:720px){.nhinner{grid-template-columns:1fr;gap:26px;max-width:490px}.nhstory{padding:34px 5%}}
@@ -12217,8 +12217,8 @@ html[dir=rtl] .ntstats,html[dir=rtl] .impactfr{text-align:center}
 #album{background:linear-gradient(#fff6ec,#fff);padding:38px 4vw 66px;text-align:center;color:#771742}
 #album h1{font-size:clamp(29px,4vw,54px);line-height:1.15;margin:0 0 24px;color:inherit}
 #album button{cursor:pointer;font:inherit;color:inherit}
-.albumChoices,#album footer{display:flex;justify-content:center;align-items:center;gap:10px}
-#album .albumChoices button,#album footer button{border:1px solid #e6bcc8;background:white;border-radius:30px;font-weight:700;padding:12px clamp(10px,2vw,28px);font-size:clamp(14px,2vw,19px)}
+.albumChoices,:is(#donation,#album) dialog footer{display:flex;justify-content:center;align-items:center;gap:10px}
+#album .albumChoices button,:is(#donation,#album) dialog footer button{border:1px solid #e6bcc8;background:white;border-radius:30px;font-weight:700;padding:12px clamp(10px,2vw,28px);font-size:clamp(14px,2vw,19px)}
 #album [aria-pressed=true]:is(button){color:white;background:#87184b;box-shadow:0 5px 15px #87184b30}
 #album section:not([hidden]){display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1120px;margin:30px auto 0}
 #album section[hidden]{display:none}
@@ -12226,11 +12226,11 @@ html[dir=rtl] .ntstats,html[dir=rtl] .impactfr{text-align:center}
 #album section :is(img,video){display:block;width:100%;height:100%;object-fit:cover;transition:transform .28s}
 #album section button:hover :is(img,video){transform:scale(1.04)}
 #album section span{position:absolute;inset:auto 0 0;color:white;background:linear-gradient(transparent,#28071fed);padding:40px 8px 14px;font-weight:bold}
-#album dialog{background:#210f1c;color:white;border:0;border-radius:16px;padding:10px;max-width:96vw;margin:auto}
-#album dialog::backdrop{background:#160611e8}
-#album dialog :is(img,video){display:block;max-height:73vh;max-width:89vw;object-fit:contain;margin:auto}
-#album footer{padding:10px 0 0;direction:ltr;background:transparent}
-#album footer button{color:#771742;font-size:25px;padding:0;width:42px;height:42px}
+:is(#donation,#album) dialog{background:#210f1c;color:white;border:0;border-radius:16px;padding:10px;max-width:96vw;margin:auto}
+:is(#donation,#album) dialog::backdrop{background:#160611e8}
+:is(#donation,#album) dialog :is(img,video){display:block;max-height:73vh;max-width:89vw;object-fit:contain;margin:auto}
+:is(#donation,#album) dialog footer{padding:10px 0 0;direction:ltr;background:transparent}
+:is(#donation,#album) dialog footer button{color:#771742;font-size:25px;padding:0;width:42px;height:42px}
 @media(max-width:680px){#album section:not([hidden]){grid-template-columns:repeat(2,1fr);gap:9px}#album section span{font-size:13px}#album{padding-top:24px}}
 
 #album section h2{grid-column:1/-1;text-align:start;font-size:clamp(23px,3vw,32px);line-height:1.2;color:#771742;margin:10px 0 0}
@@ -12280,17 +12280,17 @@ body .slider-component.ntwelcome{padding-top:0}
 .panSlide[aria-hidden=false]{transform:scale(1.055);transition:opacity 1s ease,transform 7s ease-out}
 
 .panorama:after{content:'';position:absolute;inset:65% 0 0;background:linear-gradient(transparent,#1e041854);pointer-events:none;z-index:2}
-.panorama button{background:transparent;color:white;cursor:pointer;padding:0;border:0}
-.panorama :is(.panPrev,.panNext){position:absolute;top:50%;transform:translateY(-50%);border-radius:50%;background:#280e225e;border:1px solid #fff9;width:44px;height:44px;font:34px/1 Arial;z-index:3}
-.panPrev{left:2%}.panNext{right:2%}
-.panControls{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);display:flex;align-items:center;background:#260d23a6;border-radius:28px;padding:2px 9px;z-index:3}
-.panControls button{width:26px;height:32px;display:grid;place-items:center}
-.panControls button:not(.panPlay):after{content:'';width:8px;height:8px;border-radius:12px;background:#fff9}
-.panControls button[aria-current=true]:after{background:#ffcf74;width:20px}
-.panControls .panPlay{font:bold 14px Arial;margin-left:5px}
-.panorama button:hover{background:#891949;border-radius:24px}
+
+
+
+
+
+
+
+
+
 .panorama :focus-visible{outline:3px solid #ffd687;outline-offset:-4px}
-@media(max-width:700px){.panorama{height:clamp(270px,75vw,380px)}.panSlide img:not(:only-child):not(:nth-child(2)){display:none}.panorama :is(.panNext,.panPrev){width:36px;height:36px}}
+@media(max-width:700px){.panorama{height:clamp(270px,75vw,380px)}.panSlide img:not(:only-child):not(:nth-child(2)){display:none}}
 @media(prefers-reduced-motion:reduce){.panorama .panSlide[aria-hidden]{transform:none;transition:none}}
 
 .ntwelcome .panorama{height:clamp(422px,40vw,480px);background:#670e3b}
@@ -12305,24 +12305,96 @@ body .slider-component.ntwelcome{padding-top:0}
 .panLinks a{display:inline-flex;align-items:center;gap:6px;border-radius:30px;text-decoration:none;padding:13px clamp(11px,1.15vw,19px);font:700 clamp(14px,1.1vw,17px)/1.15 Arial,sans-serif;color:#641035;background:#ffcf77}
 .panLinks a+a{color:white;background:#5b0d337d;border:1px solid #fff9}
 .panLinks a:hover{background:#fff5e3;color:#641035}
-.panorama .panControls{left:72%}
+
 [dir=rtl] .panorama .panCopy{left:auto;right:max(7%,66px)}
 html[dir=rtl] .panorama .panSlide{left:0;right:36%}
 html[dir=rtl] .panShade{transform:scaleX(-1)}
-html[dir=rtl] .panorama .panControls{left:28%}
+
 @media(max-width:900px){
 .ntwelcome .panorama{height:560px}
 html .ntwelcome .panorama .panSlide{inset:0 0 38%}
 .panorama .panShade{background:linear-gradient(0deg,#530b30,#881648 38%,#88164899 49%,transparent 63%)}
-html .ntwelcome .panorama .panCopy{left:4%;right:4%;width:auto;top:auto;bottom:57px;align-items:center;text-align:center;gap:10px}
+html .ntwelcome .panorama .panCopy{left:4%;right:4%;width:auto;top:auto;bottom:26px;align-items:center;text-align:center;gap:10px}
 .panCopy>img{width:66px}
 .panWords strong{font-size:clamp(26px,5vw,36px)}
 .panCopy .panWords p{text-align:center;font-size:16px;margin-top:6px}
 .panLinks{justify-content:center;gap:6px}
 .panLinks a{padding:11px 9px;font-size:clamp(12px,3.5vw,15px)}
-html .ntwelcome .panorama .panControls{left:50%;bottom:10px}
-.ntwelcome .panorama :is(.panNext,.panPrev){top:26%}
+
+
 }
-.panControls input{width:clamp(86px,10vw,148px);cursor:pointer;accent-color:#ffd179;margin:0 10px 0 4px}
-.panControls span{font:600 14px/1 Arial,sans-serif;font-variant-numeric:tabular-nums;color:white;min-width:50px}
-.panorama .panControls{background:#260d23cc}
+
+
+
+.ntwelcome .ntpair{gap:clamp(22px,3vw,40px);max-width:1120px}
+.ntpair article{min-width:0;display:flex}
+.ntpair .homeGalleryLink{display:flex;flex-direction:column;width:100%;padding:9px;background:#fff;border:1px solid #eeddd4;border-radius:26px;box-shadow:0 10px 30px #57122d10,0 2px 6px #57122d08;transition:box-shadow .3s,border-color .3s}
+.ntpair .ntphoto{aspect-ratio:1.5;border-radius:18px;box-shadow:none}
+.ntpair .ntphoto:not(.ntvisit) img{object-position:center 15%}
+.ntpair .ntvisit img{width:421%;right:-2%}
+.ntpair .homeGalleryLink h2{margin:0;padding:24px 4% 12px;color:#771741;font-size:clamp(25px,3vw,36px);line-height:1.1}
+.ntpair .homeGalleryLink p{padding:0 4% 22px;line-height:1.52;font-size:clamp(17px,1.65vw,19px)}
+.ntpair .cardGallery{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:auto 4% 0;padding:15px 0 9px;border-top:1px solid #eddfd7;font:600 16px/1.3 Assistant,sans-serif;color:#654859}
+.cardGallery svg{width:21px;height:21px;color:#a57530}
+.cardGallery b{display:inline-flex;align-items:center;gap:8px;margin-inline-start:auto;border-radius:24px;background:#fbeaf0;padding:8px 14px;color:#831740}
+.cardGallery b span{font:20px/1 Arial}
+.ntpair .homeGalleryLink:is(:hover,:focus-visible){border-color:#e1b273;box-shadow:0 12px 32px #6c1a3821}
+.ntpair .homeGalleryLink:is(:hover,:focus-visible) h2{text-decoration:none}
+.ntpair .homeGalleryLink:is(:hover,:focus-visible) b{background:#841843;color:white}
+@media(min-width:701px) and (max-width:900px),(max-width:430px){.ntpair .cardGallery{font-size:14px;gap:4px}.cardGallery b{padding:7px 9px;gap:4px}.cardGallery svg{width:17px}}
+@media(max-width:700px){.ntwelcome .ntpair{grid-template-columns:1fr;max-width:515px}}
+
+.nhstory .ntfilm figure{width:100%}
+.nhstory .ntfilm figure div{aspect-ratio:1.12;background:#462236;isolation:isolate}
+.nhstory .ntfilm figure div:before{content:"";position:absolute;inset:-28px;background:var(--story-bg) center/cover;filter:blur(19px) brightness(.77);z-index:-1}
+.nhstory .ntfilm figure img{object-fit:contain;object-position:center}
+
+.nhstory .ntfilm{position:relative;aspect-ratio:1.12;overflow:hidden;border-radius:22px;box-shadow:0 5px #edcd88;background:#462236;isolation:isolate}
+.nhstory .ntfilm figure{display:block;position:absolute;inset:0;visibility:hidden;opacity:0;transition:opacity .95s ease,visibility 0s .95s}
+.nhstory .ntfilm figure.focused{visibility:visible;opacity:1;z-index:1;transition:opacity .95s ease}
+.nhstory .ntfilm figure div{height:100%;border-radius:0;box-shadow:none}
+.nhstory .ntfilm figure img{transition:transform 0s 1s}
+.nhstory .ntfilm figure.focused img{transform:scale(1.035);transition:transform 5.8s ease-out}
+.nhstory .nttools{margin-top:20px}
+@media(prefers-reduced-motion:reduce){
+.nhstory .ntfilm figure,.nhstory .ntfilm figure img,.nhstory .ntfilm figure.focused,.nhstory .ntfilm figure.focused img{transition:none;transform:none}
+}
+
+#donation .abintro{display:block;max-width:820px;margin-inline:auto;text-align:center}
+
+/* Présentation des dons */
+#donation .abintro{
+ position:relative;isolation:isolate;max-width:980px;
+ margin:14px auto 34px;padding:clamp(34px,4vw,48px) clamp(22px,6vw,80px) clamp(28px,4vw,44px);
+ border:1px solid #deb471;border-radius:28px;
+ background:radial-gradient(ellipse at 0% 100%,#fbe3e5,transparent 46%),radial-gradient(ellipse at 100% 0%,#ffe8bd,transparent 45%),#fffcf6;
+ box-shadow:0 10px 24px #78253d0d,inset 0 0 0 6px #ffffff90;
+}
+#donation .abintro:before{
+ content:"♥";position:absolute;top:0;left:50%;transform:translate(-50%,-50%);
+ width:48px;height:48px;display:grid;place-items:center;
+ border-radius:50%;background:linear-gradient(145deg,#a42b5c,#73113f);color:#ffe2a1;
+ border:3px solid #fff9ef;box-shadow:0 0 0 1px #e1b977,0 5px 12px #70233b21;font:25px/1 Georgia,serif
+}
+#donation .abintro .ablabel{display:flex;align-items:center;justify-content:center;gap:12px;color:#865021;font-size:13px}
+#donation .abintro .ablabel:before,#donation .abintro .ablabel:after{content:"";width:clamp(18px,5vw,55px);height:1px;background:#d5a35b}
+#donation .abintro h1{font-size:clamp(33px,4.7vw,54px);margin:10px 0 15px;color:#781640;text-wrap:balance}
+#donation .abintro p{max-width:735px;margin:auto;font:400 clamp(18px,2vw,21px)/1.52 Assistant,sans-serif;color:#493644;text-wrap:pretty}
+html[dir=rtl] #donation .abintro .ablabel{letter-spacing:normal}
+@media(max-width:540px){#donation .abintro{margin-top:22px;border-radius:21px;padding-inline:18px}#donation .abintro .ablabel{font-size:11px;letter-spacing:1px;gap:7px}}
+
+#donation .photoRibbon{--gap:10px;overflow:hidden;display:grid;grid-template-columns:100%;gap:var(--gap);margin:-16px 0 52px;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.photoRibbon>div{display:flex;width:max-content;animation:ribbonPass 265s linear infinite}
+.photoRibbon>div:nth-child(2){animation-direction:reverse;animation-delay:-4s}
+.photoRibbon>div>div{display:flex;gap:var(--gap);padding-right:var(--gap)}
+.photoRibbon button{display:block;position:relative;padding:0;border:0;border-radius:16px;overflow:hidden;height:clamp(107px,12vw,150px);aspect-ratio:1.13;background:#f4dfd4;cursor:zoom-in}
+.photoRibbon button:nth-child(3n){aspect-ratio:1.48}
+.photoRibbon button:nth-child(4n){aspect-ratio:.86}
+.photoRibbon img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 36%;transition:transform .35s}
+.photoRibbon button:hover img{transform:scale(1.05)}
+.photoRibbon button:focus-visible{outline:3px solid #ffc359;outline-offset:-4px}
+#donation:has(dialog[open]) .photoRibbon>div,.photoRibbon:has(:focus-visible)>div{animation-play-state:paused}
+@media(hover:hover){.photoRibbon:hover>div{animation-play-state:paused}}
+@keyframes ribbonPass{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){#donation .photoRibbon{overflow-x:auto}.photoRibbon>div{animation:none}.photoRibbon>div>div+div{display:none}}
+@media(max-width:600px){#donation .photoRibbon{--gap:6px;margin-bottom:42px}.photoRibbon button{border-radius:11px}}
